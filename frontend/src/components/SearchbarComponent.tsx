@@ -37,7 +37,7 @@ export default function SearchBar({ onSearch }: SearchBarProps) {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Rechercher ..."
-        className="w-full bg-slate-900/50 text-slate-200 text-xs font-bold pl-12 pr-4 py-3.5 rounded-2xl border border-white/5 focus:border-blue-500/50 focus:bg-slate-900 outline-none transition-all placeholder:text-slate-600"
+        className="w-full bg-[var(--input-bg)] text-[var(--text-main)] text-xs font-bold pl-12 pr-4 py-3.5 rounded-2xl border border-[var(--card-border)] focus:border-blue-500/50 shadow-sm outline-none transition-all placeholder:text-[var(--text-muted)]"
       />
     </div>
   )
